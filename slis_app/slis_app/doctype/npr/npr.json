@@ -1,0 +1,119 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:NPR-{month}-{year}-{lab_code}",
+ "creation": "2026-11-15 22:22:29.503788",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "lab",
+  "lab_code",
+  "do_no",
+  "letter_date",
+  "addressee",
+  "month",
+  "year",
+  "total_samples",
+  "total_estimations",
+  "sample_breakdown",
+  "summary",
+  "staff"
+ ],
+ "fields": [
+  {
+   "fieldname": "lab",
+   "fieldtype": "Link",
+   "label": "Lab",
+   "options": "Soil Laboratory"
+  },
+  {
+   "fetch_from": "lab.lab_code",
+   "fieldname": "lab_code",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Lab Code"
+  },
+  {
+   "fieldname": "do_no",
+   "fieldtype": "Data",
+   "label": "D.O. No."
+  },
+  {
+   "default": "Today",
+   "fieldname": "letter_date",
+   "fieldtype": "Date",
+   "label": "Letter Date"
+  },
+  {
+   "fieldname": "addressee",
+   "fieldtype": "Data",
+   "label": "Addressee"
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Select",
+   "label": "Month",
+   "options": "\nJanuary\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember"
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Select",
+   "label": "Year"
+  },
+  {
+   "fieldname": "total_samples",
+   "fieldtype": "Int",
+   "label": "Total Samples"
+  },
+  {
+   "fieldname": "total_estimations",
+   "fieldtype": "Int",
+   "label": "Total Estimations"
+  },
+  {
+   "fieldname": "sample_breakdown",
+   "fieldtype": "Small Text",
+   "label": "Sample Breakdown"
+  },
+  {
+   "fieldname": "summary",
+   "fieldtype": "Text Editor",
+   "label": "Summary"
+  },
+  {
+   "fieldname": "staff",
+   "fieldtype": "Table",
+   "label": "Staff",
+   "options": "NPR Staff Entry"
+  }
+ ],
+ "grid_page_length": 50,
+ "hide_toolbar": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-11-19 17:26:58.042223",
+ "modified_by": "Administrator",
+ "module": "Slis App",
+ "name": "NPR",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

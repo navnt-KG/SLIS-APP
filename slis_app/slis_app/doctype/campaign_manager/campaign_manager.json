@@ -1,0 +1,157 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-10-17 11:48:29.675838",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_yxrf",
+  "campaign_id",
+  "panchayath",
+  "end_date",
+  "column_break_qwmq",
+  "campaign_name",
+  "campaign_year",
+  "status",
+  "column_break_xibj",
+  "district",
+  "start_date",
+  "description",
+  "section_break_qike",
+  "campaign_images",
+  "remarks",
+  "gallery_html",
+  "amended_from",
+  "tests_tab",
+  "table_jlyu"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_yxrf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "campaign_id",
+   "fieldtype": "Data",
+   "label": "Campaign ID"
+  },
+  {
+   "fieldname": "panchayath",
+   "fieldtype": "Link",
+   "label": "Panchayat",
+   "options": "Panchayath"
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date"
+  },
+  {
+   "fieldname": "column_break_qwmq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "campaign_name",
+   "fieldtype": "Data",
+   "label": "Campaign Name"
+  },
+  {
+   "fieldname": "campaign_year",
+   "fieldtype": "Data",
+   "label": "Campaign Year"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nOngoing\nCompleted\nCancelled"
+  },
+  {
+   "fieldname": "column_break_xibj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "options": "District"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "section_break_qike",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "campaign_images",
+   "fieldtype": "Table",
+   "label": "Images",
+   "options": "Campaign Images"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "gallery_html",
+   "fieldtype": "HTML",
+   "label": "Gallery"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Campaign Manager",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "tests_tab",
+   "fieldtype": "Tab Break",
+   "label": "Tests"
+  },
+  {
+   "fieldname": "table_jlyu",
+   "fieldtype": "Table",
+   "options": "Scheme Test List"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-10-23 12:27:03.984144",
+ "modified_by": "Administrator",
+ "module": "Slis App",
+ "name": "Campaign Manager",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

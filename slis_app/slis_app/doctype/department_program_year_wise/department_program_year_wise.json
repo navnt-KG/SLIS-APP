@@ -16,7 +16,7 @@
    "fieldtype": "Link",
    "in_list_view": 1,
    "label": "Program",
-   "options": "Department Programs Names",
+   "options": "Scheme or Programs",
    "reqd": 1
   },
   {
@@ -38,7 +38,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-06 12:27:25.804053",
+ "modified": "2026-07-16 15:07:21.883701",
  "modified_by": "Administrator",
  "module": "Slis App",
  "name": "Department Program Year Wise",

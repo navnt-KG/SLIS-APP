@@ -1,12 +1,12 @@
 [
  {
   "charts": [],
-  "content": "[{\"id\":\"XnF9AlWeB6\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Soil Intake Dashboard</span>\",\"col\":12}},{\"id\":\"qVByJMj3jP\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"My Dashboard\",\"col\":12}}]",
+  "content": "[{\"id\":\"qVByJMj3jP\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"My Dashboard\",\"col\":12}}]",
   "custom_blocks": [
    {
     "custom_block_name": "My Dashboard",
     "label": "My Dashboard",
-    "parent": "Soil Intake Dashboard",
+    "parent": "Samples Status",
     "parentfield": "custom_blocks",
     "parenttype": "Workspace"
    }
@@ -16,13 +16,13 @@
   "for_user": "",
   "hide_custom": 0,
   "icon": "stock",
-  "indicator_color": "green",
+  "indicator_color": "",
   "is_hidden": 0,
-  "label": "Soil Intake Dashboard",
+  "label": "Samples Status",
   "links": [],
-  "modified": "2026-05-13 12:22:24.577780",
+  "modified": "2026-11-12 16:12:47.824733",
   "module": "Slis App",
-  "name": "Soil Intake Dashboard",
+  "name": "Samples Status",
   "number_cards": [],
   "parent_page": "",
   "public": 1,
@@ -30,33 +30,39 @@
   "restrict_to_domain": null,
   "roles": [
    {
-    "parent": "Soil Intake Dashboard",
+    "parent": "Samples Status",
     "parentfield": "roles",
     "parenttype": "Workspace",
-    "role": "Soil Intaker L1"
+    "role": "Lab Employee"
    },
    {
-    "parent": "Soil Intake Dashboard",
+    "parent": "Samples Status",
     "parentfield": "roles",
     "parenttype": "Workspace",
-    "role": "Soil Tester L1"
+    "role": "Senior Chemist"
    },
    {
-    "parent": "Soil Intake Dashboard",
+    "parent": "Samples Status",
     "parentfield": "roles",
     "parenttype": "Workspace",
-    "role": "Soil Intaker L2"
+    "role": "Research Assistant"
    },
    {
-    "parent": "Soil Intake Dashboard",
+    "parent": "Samples Status",
     "parentfield": "roles",
     "parenttype": "Workspace",
-    "role": "Soil Tester L2"
+    "role": "Administrator"
+   },
+   {
+    "parent": "Samples Status",
+    "parentfield": "roles",
+    "parenttype": "Workspace",
+    "role": "slis_admin"
    }
   ],
   "sequence_id": 39.0,
   "shortcuts": [],
-  "title": "Soil Intake Dashboard"
+  "title": "Samples Status"
  },
  {
   "charts": [],
@@ -79,7 +85,7 @@
   "is_hidden": 0,
   "label": "Lab Activitites",
   "links": [],
-  "modified": "2026-05-15 14:38:58.655452",
+  "modified": "2026-06-29 10:56:21.436094",
   "module": "Slis App",
   "name": "Lab Activitites",
   "number_cards": [],

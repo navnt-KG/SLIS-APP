@@ -9,7 +9,9 @@
   "variable_key",
   "label",
   "unit",
-  "default_value"
+  "default_value",
+  "min_value",
+  "max_value"
  ],
  "fields": [
   {
@@ -34,13 +36,23 @@
    "fieldtype": "Data",
    "in_list_view": 1,
    "label": "Default Value"
+  },
+  {
+   "fieldname": "min_value",
+   "fieldtype": "Float",
+   "label": "Min Value"
+  },
+  {
+   "fieldname": "max_value",
+   "fieldtype": "Float",
+   "label": "Max Value"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2026-03-06 13:05:30.266335",
+ "modified": "2026-07-18 11:12:03.576479",
  "modified_by": "Administrator",
  "module": "Slis App",
  "name": "Soil Test Variable",

@@ -7,6 +7,7 @@
  "engine": "InnoDB",
  "field_order": [
   "lab_name",
+  "malayalam_name",
   "lab_code",
   "lab_address",
   "lab_email",
@@ -71,14 +72,19 @@
   },
   {
    "fieldname": "lab_phone_number",
-   "fieldtype": "Phone",
+   "fieldtype": "Data",
    "label": "Lab Phone Number"
+  },
+  {
+   "fieldname": "malayalam_name",
+   "fieldtype": "Data",
+   "label": "Malayalam Name"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-03-10 14:23:12.176132",
+ "modified": "2026-09-16 08:23:32.125503",
  "modified_by": "Administrator",
  "module": "Slis App",
  "name": "Soil Laboratory",

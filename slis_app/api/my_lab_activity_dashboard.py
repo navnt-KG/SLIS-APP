@@ -1,6 +1,13 @@
 import frappe
 from frappe import _
 
+# "Employee Wise Work Status" chart visibility (highest role wins):
+#   ADMIN_ROLE     -> all employees, irrespective of lab
+#   LAB_VIEW_ROLE  -> all employees of the user's own lab
+#   anyone else    -> only their own work (e.g. Soil Intaker L1)
+ADMIN_ROLE    = "slis_admin"
+LAB_VIEW_ROLE = "Soil Intaker L2"
+
 
 # ======================================================
 # GET USER'S LAB
@@ -26,6 +33,25 @@ def get_user_lab():
         return employee.custom_district_office_name or None
     else:
         return employee.custom_lab_name or None
+
+
+# ======================================================
+# ROLE CHECK
+# ======================================================
+
+def get_employee_view_scope():
+    """
+    Returns how much of the Employee Wise Work Status chart the user may see:
+      "all" -> every employee in every lab   (slis_admin)
+      "lab" -> every employee in own lab     (Soil Intaker L2)
+      "own" -> only their own work           (Soil Intaker L1 / everyone else)
+    """
+    roles = set(frappe.get_roles(frappe.session.user))
+    if ADMIN_ROLE in roles:
+        return "all"
+    if LAB_VIEW_ROLE in roles:
+        return "lab"
+    return "own"
 
 
 # ======================================================
@@ -89,6 +115,8 @@ def get_my_sample_status_data(selected_year=None, selected_month=None):
 
 # ======================================================
 # EMPLOYEE WISE WORK STATUS CHART
+# - Soil Intaker L2 : sees all employees of the lab
+# - Everyone else   : sees only their own work
 # ======================================================
 
 @frappe.whitelist()
@@ -96,12 +124,29 @@ def get_my_employee_status_data(selected_year=None, selected_month=None):
     if not selected_year:
         return {"labels": [], "datasets": []}
 
+    scope      = get_employee_view_scope()
     laboratory = get_user_lab()
-    if not laboratory:
+
+    # slis_admin sees all labs, so a lab link is not required for them
+    if scope != "all" and not laboratory:
         return {"labels": [], "datasets": [], "error": "no_lab"}
 
     start, end = build_date_range(selected_year, selected_month)
     lab_logic  = "COALESCE(NULLIF(ssc.lab_name, ''), ssc.target_lab)"
+
+    params     = [start, end]
+    lab_clause = ""
+    own_clause = ""
+
+    if scope != "all":
+        # Soil Intaker L2 and L1: limited to their own lab
+        lab_clause = f"AND ({lab_logic}) = %s"
+        params.append(laboratory)
+
+    if scope == "own":
+        # Soil Intaker L1 / others: only samples assigned to them (ToDo.allocated_to = user)
+        own_clause = "AND t.allocated_to = %s"
+        params.append(frappe.session.user)
 
     sql = f"""
         SELECT
@@ -114,10 +159,11 @@ def get_my_employee_status_data(selected_year=None, selected_month=None):
           AND t.custom_ra_employee_name IS NOT NULL
           AND t.custom_ra_employee_name != ''
           AND ssc.assigned_to_lab_date BETWEEN %s AND %s
-          AND ({lab_logic}) = %s
+          {lab_clause}
+          {own_clause}
     """
 
-    rows      = frappe.db.sql(sql, [start, end, laboratory], as_dict=True)
+    rows      = frappe.db.sql(sql, params, as_dict=True)
     employees = sorted(list(set([r.employee for r in rows if r.employee])))
 
     completed_vals = []
@@ -181,4 +227,3 @@ def get_my_scheme_data(selected_year=None, selected_month=None):
         "labels":   labels,
         "datasets": [{"name": "Samples", "values": values}]
     }
-

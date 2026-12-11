@@ -25,7 +25,13 @@ app_license = "mit"
 # ------------------
 
 #assign to button hding feature
-app_include_js = "/assets/slis_app/js/global_listview.js"
+app_include_js = [
+    "/assets/slis_app/js/global_listview.js",
+    "/assets/slis_app/js/xlsx.full.min.js",
+    "/assets/slis_app/js/hide_report_actions.js",
+    "/assets/slis_app/js/hide_list_actions.js",
+
+]
 
 
 # include js, css files in header of desk.html
@@ -136,7 +142,10 @@ app_include_js = "/assets/slis_app/js/global_listview.js"
 # override_doctype_class = {
 # 	"ToDo": "custom_app.overrides.CustomToDo"
 # }
-
+override_whitelisted_methods = {
+    "frappe.utils.global_search.search":
+        "slis_app.api.global_search.search",
+}
 # Document Events
 # ---------------
 # Hook on document methods and events
@@ -252,17 +261,25 @@ app_include_js = "/assets/slis_app/js/global_listview.js"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 doctype_list_js = {
-    "Soil Sample Collection": "public/js/soil_sample_collection_list.js"
+    "Soil Sample Collection": [
+        "public/js/soil_sample_collection_list.js",
+        "public/js/soil_sample_collection_rejection.js"
+    ],
 }
 
 
 permission_query_conditions = {
     "Soil Sample Collection": "slis_app.api.Permission.sample_permission_query",
-    "Clients": "slis_app.slis_app.doctype.clients.clients.get_permission_query_conditions"
+    "Employee": "slis_app.api.Permission.employee_permission_query",
+    "Clients": "slis_app.slis_app.doctype.clients.clients.get_permission_query_conditions",
+    "Soil Test Result": "slis_app.slis_app.doctype.soil_test_result.soil_test_result.get_permission_query_conditions",
+
 }
 
 has_permission = {
-    "Clients": "slis_app.slis_app.doctype.clients.clients.has_permission"
+    "Soil Test Result": "slis_app.slis_app.doctype.soil_test_result.soil_test_result.has_permission",
+    "Clients": "slis_app.slis_app.doctype.clients.clients.has_permission",
+    "Soil Test Result": "slis_app.slis_app.doctype.soil_test_result.soil_test_result.has_permission",
 }
 
 
@@ -287,6 +304,15 @@ doc_events = {
         "on_update": "slis_app.api.todo_status_tracker.update_sample_status"
     }
 }
+
+
+doc_events = {
+    "Soil Sample Collection": {
+        "on_update": "slis_app.api.sample_dates.stamp_completed_date",
+    },
+}
+
+
 
 fixtures = [
    {"dt": "Client Script", "filters": [["module", "=", "Slis App"]]},

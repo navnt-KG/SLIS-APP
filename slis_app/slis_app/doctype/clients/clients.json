@@ -10,8 +10,9 @@
  "field_order": [
   "login_lab_name",
   "client_type",
-  "address",
   "name_field",
+  "address",
+  "department_address",
   "column_break_pesw",
   "sample_collection_date",
   "contact_number",
@@ -26,7 +27,8 @@
   "consultancy_section_section",
   "consultancy_type",
   "education_level",
-  "column_break_ddic"
+  "column_break_ddic",
+  "institution"
  ],
  "fields": [
   {
@@ -86,6 +88,9 @@
   {
    "fieldname": "contact_number",
    "fieldtype": "Data",
+   "in_filter": 1,
+   "in_global_search": 1,
+   "in_standard_filter": 1,
    "label": "Contact Number",
    "length": 10
   },
@@ -95,6 +100,7 @@
   },
   {
    "columns": 4,
+   "depends_on": "eval:doc.client_type==\"Consultancy\" || doc.client_type==\"Farmer\"",
    "fieldname": "address",
    "fieldtype": "Small Text",
    "label": "Address",
@@ -130,20 +136,36 @@
   {
    "fieldname": "name_field",
    "fieldtype": "Data",
+   "in_filter": 1,
+   "in_global_search": 1,
+   "in_standard_filter": 1,
    "label": "Name"
   },
   {
    "fieldname": "custom_name_of_type",
    "fieldtype": "Link",
    "label": "Program Name",
-   "options": "Department Programs Names"
+   "options": "Scheme or Programs"
+  },
+  {
+   "depends_on": "eval: doc.client_type ==\"Department\"",
+   "fieldname": "department_address",
+   "fieldtype": "Link",
+   "label": "Department Address",
+   "options": "Department Office Address"
+  },
+  {
+   "depends_on": "eval: doc.client_type ==\"Consultancy\"",
+   "fieldname": "institution",
+   "fieldtype": "Data",
+   "label": "Institution/Organisation"
   }
  ],
  "grid_page_length": 50,
  "hide_toolbar": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-05-12 22:20:38.196506",
+ "modified": "2026-10-09 14:15:52.524720",
  "modified_by": "Administrator",
  "module": "Slis App",
  "name": "Clients",

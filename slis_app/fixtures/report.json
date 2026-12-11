@@ -11,7 +11,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2026-05-25 14:38:57.995296",
+  "modified": "2026-06-29 11:15:30.086231",
   "module": "Slis App",
   "name": "Narrative Progress Report",
   "prepared_report": 0,
@@ -33,6 +33,12 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "slis_admin"
+   },
+   {
+    "parent": "Narrative Progress Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
    }
   ],
   "timeout": 0
@@ -74,7 +80,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2026-05-25 14:38:24.984074",
+  "modified": "2026-06-29 11:15:43.677567",
   "module": "Slis App",
   "name": "Sample Status",
   "prepared_report": 0,
@@ -96,6 +102,12 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "slis_admin"
+   },
+   {
+    "parent": "Sample Status",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
    }
   ],
   "timeout": 0
@@ -112,7 +124,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2026-05-25 14:41:10.517829",
+  "modified": "2026-06-29 11:15:13.884549",
   "module": "Slis App",
   "name": "Assignment Pending Report",
   "prepared_report": 0,
@@ -134,6 +146,12 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "slis_admin"
+   },
+   {
+    "parent": "Assignment Pending Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
    }
   ],
   "timeout": 0
@@ -150,7 +168,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2026-03-16 12:19:08.918445",
+  "modified": "2026-08-01 11:57:44.199200",
   "module": "Slis App",
   "name": "RA Wise Report",
   "prepared_report": 0,
@@ -172,6 +190,24 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "System Manager"
+   },
+   {
+    "parent": "RA Wise Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
+   },
+   {
+    "parent": "RA Wise Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L1"
+   },
+   {
+    "parent": "RA Wise Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "slis_admin"
    }
   ],
   "timeout": 0
@@ -188,7 +224,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2026-05-25 14:39:46.641518",
+  "modified": "2026-06-29 11:19:35.408070",
   "module": "Slis App",
   "name": "Employee Movement Register Report",
   "prepared_report": 0,
@@ -210,6 +246,12 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "slis_admin"
+   },
+   {
+    "parent": "Employee Movement Register Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
    }
   ],
   "timeout": 0
@@ -226,7 +268,7 @@
   "javascript": null,
   "json": "{}",
   "letter_head": null,
-  "modified": "2026-03-08 12:35:51.877814",
+  "modified": "2026-06-29 11:16:28.639803",
   "module": "Slis App",
   "name": "Soil Sample Client Summary",
   "prepared_report": 0,
@@ -236,7 +278,26 @@
   "report_name": "Soil Sample Client Summary",
   "report_script": null,
   "report_type": "Script Report",
-  "roles": [],
+  "roles": [
+   {
+    "parent": "Soil Sample Client Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "slis_admin"
+   },
+   {
+    "parent": "Soil Sample Client Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
+   },
+   {
+    "parent": "Soil Sample Client Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L1"
+   }
+  ],
   "timeout": 0
  },
  {
@@ -251,7 +312,7 @@
   "javascript": null,
   "json": null,
   "letter_head": null,
-  "modified": "2026-05-25 14:40:05.340758",
+  "modified": "2026-06-29 11:15:21.764953",
   "module": "Slis App",
   "name": "Soil Sample Scheme Summary",
   "prepared_report": 0,
@@ -273,6 +334,604 @@
     "parentfield": "roles",
     "parenttype": "Report",
     "role": "slis_admin"
+   },
+   {
+    "parent": "Soil Sample Scheme Summary",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "{}",
+  "letter_head": null,
+  "modified": "2026-07-15 16:40:22.967599",
+  "module": "Slis App",
+  "name": "Department Samples Source Report",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Soil Sample Collection",
+  "reference_report": null,
+  "report_name": "Department Samples Source Report",
+  "report_script": "def execute(filters=None):\n    # Define columns\n    columns = [\n        {\"label\": \"Serial No\", \"fieldname\": \"serial_number\", \"fieldtype\": \"Int\", \"width\": 80},\n        {\"label\": \"Sample ID\", \"fieldname\": \"sample_id\", \"fieldtype\": \"Link\", \"options\": \"Soil Sample Collection\", \"width\": 150},\n        {\"label\": \"Target Lab\", \"fieldname\": \"target_lab\", \"fieldtype\": \"Data\", \"width\": 150},\n        {\"label\": \"Received Office\", \"fieldname\": \"received_office\", \"fieldtype\": \"Data\", \"width\": 150},\n        {\"label\": \"Collection Date\", \"fieldname\": \"collection_date\", \"fieldtype\": \"Date\", \"width\": 120},\n        {\"label\": \"Collection Program Name\", \"fieldname\": \"collection_program_name\", \"fieldtype\": \"Data\", \"width\": 200}\n    ]\n\n    # Fetch data\n    # Ensure field names here match your DocType exactly\n    data = frappe.db.sql(\"\"\"\n        SELECT \n            name, \n            target_lab, \n            district_office_name, \n            collection_date, \n            name_of_type \n        FROM `tabSoil Sample Collection` \n        ORDER BY name DESC\n    \"\"\", as_dict=True)\n\n    results = []\n    for i, row in enumerate(data, start=1):\n        results.append({\n            \"serial_number\": i,\n            \"sample_id\": row.name,\n            \"target_lab\": row.target_lab,\n            \"received_office\": row.district_office_name,\n            \"collection_date\": row.collection_date,\n            \"collection_program_name\": row.name_of_type\n        })\n\n    return columns, results",
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Department Samples Source Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Department Samples Source Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Creator"
+   },
+   {
+    "parent": "Department Samples Source Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Lab Assistant"
+   },
+   {
+    "parent": "Department Samples Source Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Managing Director"
+   },
+   {
+    "parent": "Department Samples Source Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Assistant Director"
+   },
+   {
+    "parent": "Department Samples Source Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Research Assistant"
+   },
+   {
+    "parent": "Department Samples Source Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "PSC Officer"
+   },
+   {
+    "parent": "Department Samples Source Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Senior Chemist"
+   },
+   {
+    "parent": "Department Samples Source Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L1"
+   },
+   {
+    "parent": "Department Samples Source Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Asset & Stock Manager L1"
+   },
+   {
+    "parent": "Department Samples Source Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "{}",
+  "letter_head": null,
+  "modified": "2026-07-16 11:52:37.340372",
+  "module": "Slis App",
+  "name": "Defective Sample Report",
+  "prepared_report": 0,
+  "query": "SELECT \n    name AS \"Sample ID:Link/Soil Sample Collection:150\", \n    status AS \"Status:Data:100\", \n    rejection_remarks AS \"Remark:Text:200\", \n    collection_date AS \"Date:Date:120\", \n    district_name AS \"District:Data:150\", \n    name_of_type AS \"Scheme/Program Name:Data:200\", \n    target_lab AS \"Target Lab:Data:150\",\n    lab_name AS \"Recieving Lab:Data:150\"\nFROM `tabSoil Sample Collection`\nWHERE status = 'Rejected'\nORDER BY collection_date DESC",
+  "ref_doctype": "Soil Sample Collection",
+  "reference_report": null,
+  "report_name": "Defective Sample Report",
+  "report_script": null,
+  "report_type": "Query Report",
+  "roles": [
+   {
+    "parent": "Defective Sample Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Defective Sample Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Creator"
+   },
+   {
+    "parent": "Defective Sample Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Lab Assistant"
+   },
+   {
+    "parent": "Defective Sample Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Managing Director"
+   },
+   {
+    "parent": "Defective Sample Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Assistant Director"
+   },
+   {
+    "parent": "Defective Sample Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Research Assistant"
+   },
+   {
+    "parent": "Defective Sample Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "PSC Officer"
+   },
+   {
+    "parent": "Defective Sample Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Senior Chemist"
+   },
+   {
+    "parent": "Defective Sample Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L1"
+   },
+   {
+    "parent": "Defective Sample Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Asset & Stock Manager L1"
+   },
+   {
+    "parent": "Defective Sample Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-08-10 10:00:16.663065",
+  "module": "Slis App",
+  "name": "Department Office Report",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Soil Sample Collection",
+  "reference_report": null,
+  "report_name": "Department Office Report",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Department Office Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Creator"
+   },
+   {
+    "parent": "Department Office Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Department Office Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Research Assistant"
+   },
+   {
+    "parent": "Department Office Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Senior Chemist"
+   },
+   {
+    "parent": "Department Office Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L1"
+   },
+   {
+    "parent": "Department Office Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
+   },
+   {
+    "parent": "Department Office Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Master Creator L2"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-10-26 17:26:25.676613",
+  "module": "Slis App",
+  "name": "Soil Sample Life Cycle Report",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Soil Sample Collection",
+  "reference_report": null,
+  "report_name": "Soil Sample Life Cycle Report",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Soil Sample Life Cycle Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Creator"
+   },
+   {
+    "parent": "Soil Sample Life Cycle Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Soil Sample Life Cycle Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Research Assistant"
+   },
+   {
+    "parent": "Soil Sample Life Cycle Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Senior Chemist"
+   },
+   {
+    "parent": "Soil Sample Life Cycle Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L1"
+   },
+   {
+    "parent": "Soil Sample Life Cycle Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
+   },
+   {
+    "parent": "Soil Sample Life Cycle Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Master Creator L2"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-11-12 11:44:48.559607",
+  "module": "Slis App",
+  "name": "ADSS Samples Overview",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Soil Sample Collection",
+  "reference_report": null,
+  "report_name": "ADSS Samples Overview",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "ADSS Samples Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Creator"
+   },
+   {
+    "parent": "ADSS Samples Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "ADSS Samples Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Research Assistant"
+   },
+   {
+    "parent": "ADSS Samples Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Senior Chemist"
+   },
+   {
+    "parent": "ADSS Samples Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L1"
+   },
+   {
+    "parent": "ADSS Samples Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
+   },
+   {
+    "parent": "ADSS Samples Overview",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Master Creator L2"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-11-12 12:39:01.540071",
+  "module": "Slis App",
+  "name": "Panchayath Scheme Wise Samples",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Soil Sample Collection",
+  "reference_report": null,
+  "report_name": "Panchayath Scheme Wise Samples",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Panchayath Scheme Wise Samples",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Creator"
+   },
+   {
+    "parent": "Panchayath Scheme Wise Samples",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Panchayath Scheme Wise Samples",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Research Assistant"
+   },
+   {
+    "parent": "Panchayath Scheme Wise Samples",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Senior Chemist"
+   },
+   {
+    "parent": "Panchayath Scheme Wise Samples",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L1"
+   },
+   {
+    "parent": "Panchayath Scheme Wise Samples",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
+   },
+   {
+    "parent": "Panchayath Scheme Wise Samples",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Master Creator L2"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": "{}",
+  "letter_head": null,
+  "modified": "2026-11-12 14:45:14.139695",
+  "module": "Slis App",
+  "name": "Campaign Wise Samples Report",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Soil Sample Collection",
+  "reference_report": null,
+  "report_name": "Campaign Wise Samples Report",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Campaign Wise Samples Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Creator"
+   },
+   {
+    "parent": "Campaign Wise Samples Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Campaign Wise Samples Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Research Assistant"
+   },
+   {
+    "parent": "Campaign Wise Samples Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Senior Chemist"
+   },
+   {
+    "parent": "Campaign Wise Samples Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L1"
+   },
+   {
+    "parent": "Campaign Wise Samples Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
+   },
+   {
+    "parent": "Campaign Wise Samples Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Master Creator L2"
+   }
+  ],
+  "timeout": 0
+ },
+ {
+  "add_total_row": 0,
+  "add_translate_data": 0,
+  "columns": [],
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Report",
+  "filters": [],
+  "is_standard": "Yes",
+  "javascript": null,
+  "json": null,
+  "letter_head": null,
+  "modified": "2026-11-12 14:52:49.037995",
+  "module": "Slis App",
+  "name": "Lab Wise Sample Status Report",
+  "prepared_report": 0,
+  "query": null,
+  "ref_doctype": "Soil Sample Collection",
+  "reference_report": null,
+  "report_name": "Lab Wise Sample Status Report",
+  "report_script": null,
+  "report_type": "Script Report",
+  "roles": [
+   {
+    "parent": "Lab Wise Sample Status Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Creator"
+   },
+   {
+    "parent": "Lab Wise Sample Status Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "System Manager"
+   },
+   {
+    "parent": "Lab Wise Sample Status Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Research Assistant"
+   },
+   {
+    "parent": "Lab Wise Sample Status Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Senior Chemist"
+   },
+   {
+    "parent": "Lab Wise Sample Status Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L1"
+   },
+   {
+    "parent": "Lab Wise Sample Status Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Soil Intaker L2"
+   },
+   {
+    "parent": "Lab Wise Sample Status Report",
+    "parentfield": "roles",
+    "parenttype": "Report",
+    "role": "Master Creator L2"
    }
   ],
   "timeout": 0

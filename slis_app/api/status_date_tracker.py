@@ -7,6 +7,9 @@ def set_status_date(doc, method):
 
     if doc.status == "With Research Assistant" and not doc.assigned_to_ra__date:
         doc.db_set("assigned_to_ra__date", nowdate())
+    
+    if doc.status == "With Assistant Director" and not doc.assistant_director_date:
+        doc.db_set("assistant_director_date", nowdate())
 
     if doc.status == "completed" and not doc.completed_date:
         doc.db_set("completed_date", nowdate())

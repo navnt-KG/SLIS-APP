@@ -14,7 +14,8 @@ def before_insert(doc, method):
             "employee_name",
             "employment_type",
             "custom_lab_name",
-            "custom_district_office_name"
+            "custom_district_office_name",
+            "designation"
         ],
         as_dict=True
     )
@@ -26,6 +27,7 @@ def before_insert(doc, method):
 
     # Creator details
     doc.created_by = employee.employee_name   # Full Name
+    doc.custom_designation = employee.designation  # Custom Designation
     doc.creator_user = user                   # Email/User ID
 
     doc.employee_type = employee_type

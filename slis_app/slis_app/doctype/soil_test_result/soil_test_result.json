@@ -19,7 +19,8 @@
   "lab_code_start",
   "html",
   "test_sample_data",
-  "name_of_type"
+  "name_of_type",
+  "campaign_name"
  ],
  "fields": [
   {
@@ -68,7 +69,8 @@
    "depends_on": "eval:doc.client_type == 'Department'",
    "fieldname": "name_of_type",
    "fieldtype": "Data",
-   "label": "Program Name"
+   "label": "Program Name",
+   "read_only": 1
   },
   {
    "fieldname": "test_sample_data",
@@ -91,6 +93,7 @@
   {
    "fieldname": "lab_code_prefix",
    "fieldtype": "Data",
+   "hidden": 1,
    "label": "Lab code Prefix"
   },
   {
@@ -108,13 +111,21 @@
    "fieldtype": "Link",
    "label": "Sample Id",
    "options": "Soil Sample Collection"
+  },
+  {
+   "depends_on": "eval: doc.client_type == \"Department\"",
+   "fetch_from": "main_sample_id.custom_campaign_name",
+   "fieldname": "campaign_name",
+   "fieldtype": "Data",
+   "label": "Campaign Name",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "hide_toolbar": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-07 20:24:12.305081",
+ "modified": "2026-11-09 10:42:18.952983",
  "modified_by": "Administrator",
  "module": "Slis App",
  "name": "Soil Test Result",
